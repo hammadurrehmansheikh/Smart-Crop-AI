@@ -1,0 +1,20 @@
+# Smart Crop AI - Python Dependencies
+# Tested compatible with Python 3.10 - 3.14
+
+streamlit>=1.38.0
+tensorflow>=2.16.0
+keras>=3.0.0
+opencv-python>=4.9.0
+pillow>=10.3.0
+numpy>=1.26.0
+pandas>=2.2.0
+scikit-learn>=1.4.0
+joblib>=1.4.0
+plotly>=5.20.0
+matplotlib>=3.8.0
+sqlalchemy>=2.0.29
+pytest>=8.0.0
+# Optional for MySQL backend upgrade:
+# pymysql>=1.1.0
+# Optional for Arduino IoT serial communication:
+# pyserial>=3.5

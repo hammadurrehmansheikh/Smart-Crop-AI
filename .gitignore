@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local runtime database & user uploads
+*.db
+*.sqlite3
+uploads/*
+!uploads/.gitkeep
+
+# Trained model binaries & local datasets
+models/*.keras
+models/*.joblib
+models/*.json
+!models/.gitkeep
+data/raw/
+reports/*.png
+reports/*.txt
+reports/*.json
+!reports/.gitkeep
+
+# Environment files
+.env
